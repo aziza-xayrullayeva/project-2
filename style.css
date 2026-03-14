@@ -1,0 +1,29 @@
+.card {
+    width: 600px;
+    height: 600px;
+    background-color: blue;
+    padding: 10px 0;
+    margin: 20px auto;
+    display: flex;
+    /* x - start, center, end, space-between, space-evenly, space-around */
+    justify-content: space-around;
+    /* y - start, center, end */
+    align-items: start;
+    flex-direction: row;
+    /* column- ustun, row-qator, column-reverse, row-reverse */
+}
+.card-element {
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border: 1px solid red;
+    order: 0;
+}
+
+.card-element:nth-of-type(2){
+    order: 1;
+}
+
+.card-element:nth-of-type(1) {
+    align-self: end;
+}
